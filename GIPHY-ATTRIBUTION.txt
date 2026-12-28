@@ -1,0 +1,11 @@
+GIPHY attribution requirement
+
+The GIF panel displays the required “Powered by GIPHY” attribution text and supports creator attribution lookup by long-pressing a GIF.
+
+GIPHY API Terms also require the official GIPHY logo and creator/source attribution when available. The approved logo archive could not be retrieved in this build environment, so the image asset is intentionally not replaced with an imitation.
+
+Before public distribution, download the approved attribution marks from GIPHY's developer documentation and add the appropriate logo asset to the GIF panel:
+https://developers.giphy.com/docs/api/quick-start-guide/
+https://developers.giphy.com/docs/sdk/design-guidelines/
+
+Do not treat this prototype archive as having complete brand attribution until the approved logo is added.

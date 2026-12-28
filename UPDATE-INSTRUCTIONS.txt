@@ -1,0 +1,27 @@
+GlyphBoard 0.3.14 — full source archive
+
+New in 0.3.14: letter order fix, clipboard privacy settings, whole-emoji Backspace,
+stable keyboard height, Shift can be switched off. See README.md.
+
+This archive contains the complete Android Studio project.
+
+1. Extract the archive.
+2. Open the GlyphBoard folder in Android Studio (the folder containing settings.gradle.kts).
+3. Run Gradle Sync.
+4. Build and install the app over the previous version.
+5. Open GlyphBoard settings → “GIF-каталог · GIPHY”, enter your own GIPHY API key, and select the content rating (G or PG).
+
+New in 0.3.13:
+- Fixed animated GIPHY preview scaling: Movie frames now use an explicit center-crop canvas transform and fill the preview card.
+- Increased GIF browsing keyboard height by 30 dp and slightly increased the height of the search-mode letter rows.
+- GIF browsing hides the letter keyboard; tapping the search field reveals a cursor and the custom letter layout.
+- Moved popular/recent/favorites and topic shortcuts below the preview grid.
+- GIF content URIs remain readable across multiple metadata/content opens for up to two minutes, rather than being consumed on the first open.
+- GIFs continue to be transferred as image/gif to compatible editors; Delta Chat versions with image-keyboard sticker support can render them as animated stickers.
+- GIPHY results remain in their returned order; all media requests are direct and no media is written to disk.
+- Existing configurable G/PG content rating, G default, remains unchanged.
+- “Powered by GIPHY” attribution text is shown in the picker. Long-press a GIF to view/search its creator when attribution is available.
+- Before public distribution, add the official GIPHY logo from the approved attribution pack; current source includes the attribution text and creator lookup but not the official logo image asset.
+
+The archive contains source files, not a prebuilt APK. Android Studio or build.sh
+will build the APK on your machine. Internet access is required at runtime for GIPHY.
